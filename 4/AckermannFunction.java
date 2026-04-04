@@ -2,17 +2,6 @@ import java.math.BigInteger;
 
 public class AckermannFunction {
 
-    /*
-     *
-     * 
-     * 
-     * 
-     * 
-     * 
-     * 
-     * 
-     * 
-     */
     public static BigInteger ackermann(BigInteger x, BigInteger y) {
         
         // if y = 0 then 0
